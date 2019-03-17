@@ -1,4 +1,4 @@
-There is two method to compile the game:\
+There is two method to compile the game:
 
 ### Source code
 
