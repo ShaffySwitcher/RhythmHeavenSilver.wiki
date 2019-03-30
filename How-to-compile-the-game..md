@@ -13,4 +13,4 @@ There is two method to compile the game:
 * Download FLIPS (https://www.romhacking.net/utilities/1040/)
 * Execute FLIPS and press "Apply Patch", open the BPS/IPS patch you just downloaded, then open the Rhythm Tengoku (JPN) ROM and save the patched ROM.
 
-If there is any problem, please contact me on GBATemp or Twitter or Discord (Suika Ibuki#1977) or use the issue tracker.
+If there is any problem, please contact me on GBATemp or Twitter or Discord (Shaffy#1977) or use the issue tracker.
