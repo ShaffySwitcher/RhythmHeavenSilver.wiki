@@ -1,1 +1,1 @@
-Welcome to the RhythmTengokuENPatch wiki!
+Welcome to the RhythmTengokuENPatch wiki! **(This is OLD and OBSOLETE!)**
